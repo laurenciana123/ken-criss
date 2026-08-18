@@ -1,0 +1,3075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KEN & CRISS | Shoes Shop</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f6f2;
+    color:#222;
+}
+
+/* =========================
+   COLORS
+========================= */
+
+:root{
+    --black:#171717;
+    --cream:#f8f6f2;
+    --beige:#e9e0d4;
+    --brown:#876b54;
+    --gold:#b28a52;
+    --gray:#777;
+    --white:#fff;
+    --border:#ddd5ca;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(248,246,242,.96);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+}
+
+.navbar{
+    max-width:1250px;
+    margin:auto;
+    padding:17px 25px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo{
+    text-decoration:none;
+    color:var(--black);
+    font-size:24px;
+    font-weight:900;
+    letter-spacing:3px;
+    margin-right:auto;
+}
+
+.logo span{
+    color:var(--brown);
+}
+
+nav{
+    display:flex;
+    gap:2px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-size:12px;
+    padding:10px 11px;
+    border-radius:20px;
+}
+
+nav a:hover{
+    background:var(--beige);
+}
+
+.nav-actions{
+    display:flex;
+    gap:7px;
+}
+
+.login-btn,
+.cart-btn{
+    border:none;
+    padding:10px 14px;
+    border-radius:25px;
+    font-weight:bold;
+}
+
+.login-btn{
+    background:var(--black);
+    color:white;
+}
+
+.cart-btn{
+    background:var(--beige);
+}
+
+#cartCount{
+    background:var(--brown);
+    color:white;
+    padding:2px 6px;
+    border-radius:50%;
+    font-size:10px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:700px;
+
+    display:flex;
+    align-items:center;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(248,246,242,.98),
+        rgba(248,246,242,.75) 40%,
+        rgba(248,246,242,.05)
+    ),
+    url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.hero-content{
+    max-width:1250px;
+    width:100%;
+    margin:auto;
+    padding:50px 25px;
+}
+
+.eyebrow{
+    color:var(--brown);
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:4px;
+    margin-bottom:18px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-weight:500;
+    font-size:clamp(55px,8vw,105px);
+    line-height:.92;
+}
+
+.hero h1 span{
+    color:var(--brown);
+    font-style:italic;
+}
+
+.hero p{
+    max-width:520px;
+    color:#625e59;
+    font-size:16px;
+    line-height:1.8;
+    margin:25px 0;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.primary-btn,
+.secondary-btn{
+    display:inline-block;
+    padding:13px 23px;
+    border-radius:28px;
+    text-decoration:none;
+    font-weight:bold;
+    border:none;
+}
+
+.primary-btn{
+    background:var(--black);
+    color:white;
+}
+
+.secondary-btn{
+    background:white;
+    color:#222;
+    border:1px solid var(--border);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    padding:85px 25px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:42px;
+}
+
+.section-heading small{
+    color:var(--brown);
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.section-heading h2{
+    font-family:Georgia,serif;
+    font-weight:500;
+    font-size:44px;
+    margin:8px 0;
+}
+
+.section-heading p{
+    color:var(--gray);
+    max-width:650px;
+    margin:auto;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+    background:#eee8df;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:55px;
+    align-items:center;
+}
+
+.about-image{
+    min-height:500px;
+    border-radius:25px;
+
+    background:
+    url("https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=1000&q=85")
+    center/cover;
+}
+
+.about-text h2{
+    font-family:Georgia,serif;
+    font-size:45px;
+    font-weight:500;
+    margin:10px 0 18px;
+}
+
+.about-text p{
+    color:#68635d;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-top:22px;
+}
+
+.feature{
+    background:white;
+    padding:18px;
+    border-radius:15px;
+}
+
+.feature strong{
+    display:block;
+    margin-bottom:5px;
+}
+
+.feature span{
+    color:var(--gray);
+    font-size:12px;
+}
+
+/* =========================
+   SHOP
+========================= */
+
+.shop{
+    background:white;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.product-card{
+    background:#faf8f4;
+    border:1px solid #e5dfd7;
+    border-radius:19px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 40px #00000014;
+}
+
+.product-image{
+    height:250px;
+    overflow:hidden;
+    background:#eee;
+}
+
+.product-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.product-card:hover img{
+    transform:scale(1.05);
+}
+
+.product-info{
+    padding:17px;
+}
+
+.product-category{
+    color:var(--brown);
+    font-size:10px;
+    letter-spacing:2px;
+    font-weight:bold;
+}
+
+.product-info h3{
+    font-size:16px;
+    margin:7px 0;
+}
+
+.product-info p{
+    color:var(--gray);
+    font-size:12px;
+    min-height:38px;
+    line-height:1.5;
+}
+
+.product-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:15px;
+}
+
+.price{
+    font-weight:800;
+}
+
+.add-cart{
+    border:none;
+    background:var(--black);
+    color:white;
+    border-radius:20px;
+    padding:9px 12px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.add-cart:hover{
+    background:var(--brown);
+}
+
+/* =========================
+   PRODUCT GUIDE
+========================= */
+
+.guide{
+    background:var(--cream);
+}
+
+.guide-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.guide-card{
+    background:white;
+    padding:27px;
+    border-radius:19px;
+    border:1px solid var(--border);
+}
+
+.guide-number{
+    font:38px Georgia;
+    color:var(--brown);
+}
+
+.guide-card h3{
+    margin:5px 0 9px;
+}
+
+.guide-card p{
+    color:var(--gray);
+    font-size:13px;
+    line-height:1.7;
+}
+
+/* =========================
+   PURCHASE HISTORY
+========================= */
+
+.history{
+    background:#eee8df;
+}
+
+.history-login-message{
+    max-width:650px;
+    margin:auto;
+    background:white;
+    padding:50px 30px;
+    border-radius:24px;
+    text-align:center;
+    border:1px solid var(--border);
+}
+
+.history-icon{
+    font-size:45px;
+    margin-bottom:12px;
+}
+
+.history-login-message h3{
+    font:500 28px Georgia;
+    margin-bottom:9px;
+}
+
+.history-login-message p{
+    color:var(--gray);
+    margin-bottom:22px;
+}
+
+.order-card{
+    background:white;
+    border-radius:20px;
+    padding:23px;
+    margin-bottom:16px;
+    border:1px solid var(--border);
+}
+
+.order-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #eee;
+    padding-bottom:14px;
+    margin-bottom:13px;
+}
+
+.order-number{
+    font-weight:bold;
+}
+
+.order-date{
+    color:#888;
+    font-size:12px;
+    margin-top:4px;
+}
+
+.order-status{
+    padding:6px 11px;
+    background:#e7efe4;
+    color:#52704d;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.order-product{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:9px 0;
+}
+
+.order-product img{
+    width:70px;
+    height:70px;
+    object-fit:cover;
+    border-radius:11px;
+}
+
+.order-product h4{
+    margin-bottom:4px;
+}
+
+.order-product p{
+    color:#777;
+    font-size:12px;
+    margin:3px 0;
+}
+
+.order-total{
+    text-align:right;
+    border-top:1px solid #eee;
+    padding-top:13px;
+    margin-top:8px;
+    font-size:17px;
+    font-weight:bold;
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews{
+    background:white;
+}
+
+.review-summary{
+    max-width:500px;
+    margin:0 auto 40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:18px;
+
+    background:#f8f6f2;
+    padding:23px;
+    border-radius:20px;
+}
+
+.rating-number{
+    font:55px Georgia;
+    color:var(--brown);
+}
+
+.big-stars,
+.review-stars{
+    color:var(--gold);
+    letter-spacing:3px;
+}
+
+.review-summary p{
+    color:#777;
+    margin-top:4px;
+    font-size:12px;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.review-card{
+    background:#f8f6f2;
+    border:1px solid #e1dbd2;
+    border-radius:19px;
+    padding:23px;
+}
+
+.review-card>p{
+    color:#666;
+    line-height:1.7;
+    font-size:13px;
+    margin:14px 0 22px;
+}
+
+.review-user{
+    display:flex;
+    align-items:center;
+    gap:9px;
+}
+
+.avatar{
+    width:39px;
+    height:39px;
+    border-radius:50%;
+    background:#e5d8c8;
+    color:#6d5542;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-weight:bold;
+}
+
+.review-user strong{
+    display:block;
+    font-size:12px;
+}
+
+.review-user small{
+    color:#888;
+    font-size:10px;
+    display:block;
+}
+
+.write-review{
+    max-width:700px;
+    margin:55px auto 0;
+    background:#eee8df;
+    padding:32px;
+    border-radius:23px;
+}
+
+.write-review h3{
+    font:500 29px Georgia;
+    margin-bottom:7px;
+}
+
+.write-review>p{
+    color:#777;
+    margin-bottom:20px;
+}
+
+.write-review form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.write-review input,
+.write-review textarea,
+.write-review select{
+    width:100%;
+    padding:13px;
+    border:1px solid #d8d1c8;
+    border-radius:11px;
+    background:white;
+    outline:none;
+}
+
+.write-review textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+.star-select label{
+    display:block;
+    font-size:12px;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:var(--black);
+    color:white;
+    padding:55px 25px 25px;
+}
+
+.footer-grid{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:35px;
+}
+
+footer h3{
+    margin-bottom:13px;
+}
+
+footer p,
+footer a{
+    color:#aaa39c;
+    text-decoration:none;
+    font-size:13px;
+    display:block;
+    margin:8px 0;
+}
+
+.copyright{
+    max-width:1200px;
+    margin:35px auto 0;
+    padding-top:18px;
+    border-top:1px solid #333;
+    text-align:center;
+    color:#777;
+    font-size:12px;
+}
+
+/* =========================
+   LOGIN MODAL
+========================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:3000;
+
+    background:#000a;
+
+    align-items:center;
+    justify-content:center;
+
+    padding:20px;
+}
+
+.modal.active{
+    display:flex;
+}
+
+.login-box{
+    width:100%;
+    max-width:420px;
+    background:white;
+    border-radius:23px;
+    padding:32px;
+    position:relative;
+}
+
+.login-box h2{
+    font:500 35px Georgia;
+    margin-bottom:20px;
+}
+
+.close{
+    position:absolute;
+    right:18px;
+    top:11px;
+
+    border:0;
+    background:none;
+
+    font-size:27px;
+    color:#777;
+}
+
+.form-group{
+    margin-bottom:14px;
+}
+
+.form-group label{
+    display:block;
+    font-size:12px;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+
+.form-group input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:9px;
+    outline:none;
+}
+
+.login-submit{
+    width:100%;
+    padding:13px;
+    border:0;
+    border-radius:24px;
+    background:var(--black);
+    color:white;
+    font-weight:bold;
+}
+
+/* =========================
+   CART
+========================= */
+
+.cart-panel{
+    position:fixed;
+
+    right:-430px;
+    top:0;
+
+    width:410px;
+    max-width:94%;
+    height:100vh;
+
+    background:white;
+
+    z-index:2500;
+
+    box-shadow:-15px 0 40px #0000001f;
+
+    transition:.35s;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.cart-panel.open{
+    right:0;
+}
+
+.cart-header{
+    padding:21px;
+
+    border-bottom:1px solid #eee;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.cart-header h2{
+    font:500 27px Georgia;
+}
+
+.cart-items{
+    padding:18px;
+    overflow-y:auto;
+    flex:1;
+}
+
+.cart-item{
+    display:grid;
+    grid-template-columns:68px 1fr auto;
+    gap:10px;
+
+    padding:12px 0;
+
+    border-bottom:1px solid #eee;
+}
+
+.cart-item img{
+    width:68px;
+    height:68px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.cart-item h4{
+    font-size:13px;
+}
+
+.cart-item small{
+    color:#777;
+    display:block;
+    margin-top:4px;
+}
+
+.remove-btn{
+    border:0;
+    background:none;
+    color:#a66;
+    font-size:11px;
+    margin-top:5px;
+}
+
+.cart-footer{
+    border-top:1px solid #eee;
+    padding:19px;
+}
+
+.total-row{
+    display:flex;
+    justify-content:space-between;
+
+    font-size:18px;
+    font-weight:800;
+
+    margin-bottom:14px;
+}
+
+.checkout-btn{
+    width:100%;
+    padding:14px;
+
+    border:0;
+    border-radius:24px;
+
+    background:var(--black);
+    color:white;
+
+    font-weight:bold;
+}
+
+.empty-cart{
+    text-align:center;
+    padding:60px 15px;
+    color:#888;
+}
+
+/* =========================
+   TOAST
+========================= */
+
+.toast{
+    position:fixed;
+
+    bottom:23px;
+    left:50%;
+
+    transform:translateX(-50%) translateY(100px);
+
+    background:var(--black);
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:28px;
+
+    z-index:5000;
+
+    opacity:0;
+
+    transition:.3s;
+
+    font-size:13px;
+}
+
+.toast.show{
+    opacity:1;
+    transform:translateX(-50%) translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1100px){
+
+    .product-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .review-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:850px){
+
+    nav{
+        display:none;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .guide-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .navbar{
+        padding:14px;
+    }
+
+    .logo{
+        font-size:19px;
+    }
+
+    .hero{
+        min-height:600px;
+    }
+
+    .hero h1{
+        font-size:58px;
+    }
+
+    .product-grid,
+    .review-grid,
+    .guide-grid{
+        grid-template-columns:1fr;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-heading h2{
+        font-size:36px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+<div class="navbar">
+
+<a href="#home" class="logo">
+KEN <span>&</span> CRISS
+</a>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About Us</a>
+
+<a href="#shop">Shop</a>
+
+<a href="#guide">Product Guide</a>
+
+<a href="#history">Purchase History</a>
+
+<a href="#reviews">Reviews</a>
+
+</nav>
+
+<div class="nav-actions">
+
+<button
+class="login-btn"
+id="loginButton"
+onclick="openLogin()">
+Log In
+</button>
+
+<button
+class="cart-btn"
+onclick="toggleCart()">
+
+🛒 Cart
+
+<span id="cartCount">0</span>
+
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HOME
+========================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+STEP INTO YOUR STYLE
+</div>
+
+<h1>
+Walk with<br>
+<span>confidence.</span>
+</h1>
+
+<p>
+Discover carefully selected footwear designed
+for everyday comfort, timeless style,
+and effortless confidence.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#shop" class="primary-btn">
+Shop Collection
+</a>
+
+<a href="#about" class="secondary-btn">
+Our Story
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="about" id="about">
+
+<div class="container about-grid">
+
+<div class="about-image"></div>
+
+<div class="about-text">
+
+<div class="eyebrow">
+ABOUT KEN & CRISS
+</div>
+
+<h2>
+Shoes that fit your everyday story.
+</h2>
+
+<p>
+KEN & CRISS is a contemporary shoe shop created
+for people who believe that good footwear should
+look good and feel good.
+</p>
+
+<p>
+From clean everyday sneakers to elegant heels
+and dependable boots, our collection brings
+together versatile styles for different moments
+in life.
+</p>
+
+<div class="features">
+
+<div class="feature">
+<strong>👟 Everyday Comfort</strong>
+<span>
+Shoes made for your daily adventures.
+</span>
+</div>
+
+<div class="feature">
+<strong>✨ Timeless Style</strong>
+<span>
+Easy-to-wear designs that never feel outdated.
+</span>
+</div>
+
+<div class="feature">
+<strong>🤍 Carefully Selected</strong>
+<span>
+Styles chosen with quality in mind.
+</span>
+</div>
+
+<div class="feature">
+<strong>🚶 Made to Move</strong>
+<span>
+Footwear for work, weekends and everything between.
+</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SHOP
+========================= -->
+
+<section class="shop" id="shop">
+
+<div class="container">
+
+<div class="section-heading">
+
+<small>
+THE COLLECTION
+</small>
+
+<h2>
+Find Your Pair
+</h2>
+
+<p>
+Explore our collection of everyday footwear,
+statement styles and timeless essentials.
+</p>
+
+</div>
+
+<div
+class="product-grid"
+id="productGrid">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PRODUCT GUIDE
+========================= -->
+
+<section class="guide" id="guide">
+
+<div class="container">
+
+<div class="section-heading">
+
+<small>
+PRODUCT GUIDE
+</small>
+
+<h2>
+Choose Your Perfect Pair
+</h2>
+
+<p>
+Not sure what style is right for you?
+Start here.
+</p>
+
+</div>
+
+<div class="guide-grid">
+
+<div class="guide-card">
+
+<div class="guide-number">
+01
+</div>
+
+<h3>
+Everyday Sneakers
+</h3>
+
+<p>
+Perfect for school, errands, casual outings
+and everyday city walks.
+</p>
+
+</div>
+
+
+<div class="guide-card">
+
+<div class="guide-number">
+02
+</div>
+
+<h3>
+Running Shoes
+</h3>
+
+<p>
+Look for lightweight construction,
+cushioning and breathable materials.
+</p>
+
+</div>
+
+
+<div class="guide-card">
+
+<div class="guide-number">
+03
+</div>
+
+<h3>
+Boots
+</h3>
+
+<p>
+A great option for cooler days,
+outdoor looks and elevated casual outfits.
+</p>
+
+</div>
+
+
+<div class="guide-card">
+
+<div class="guide-number">
+04
+</div>
+
+<h3>
+Heels
+</h3>
+
+<p>
+Choose block heels for stability
+or classic heels for formal occasions.
+</p>
+
+</div>
+
+
+<div class="guide-card">
+
+<div class="guide-number">
+05
+</div>
+
+<h3>
+Sandals
+</h3>
+
+<p>
+Lightweight and easy for warm-weather
+outfits and relaxed weekends.
+</p>
+
+</div>
+
+
+<div class="guide-card">
+
+<div class="guide-number">
+06
+</div>
+
+<h3>
+Check Your Size
+</h3>
+
+<p>
+Measure your foot at the end of the day
+and compare it with our size guide.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PURCHASE HISTORY
+========================= -->
+
+<section class="history" id="history">
+
+<div class="container">
+
+<div class="section-heading">
+
+<small>
+YOUR ORDERS
+</small>
+
+<h2>
+Purchase History
+</h2>
+
+<p>
+Keep track of your previous KEN & CRISS purchases.
+</p>
+
+</div>
+
+<div id="purchaseHistory">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     REVIEWS
+========================= -->
+
+<section class="reviews" id="reviews">
+
+<div class="container">
+
+<div class="section-heading">
+
+<small>
+WHAT OUR CUSTOMERS SAY
+</small>
+
+<h2>
+Customer Reviews
+</h2>
+
+<p>
+Real style. Real comfort. Real experiences.
+</p>
+
+</div>
+
+
+<div class="review-summary">
+
+<div
+class="rating-number"
+id="ratingNumber">
+4.8
+</div>
+
+<div>
+
+<div class="big-stars">
+★★★★★
+</div>
+
+<p id="ratingText">
+Based on 128 customer reviews
+</p>
+
+</div>
+
+</div>
+
+
+<div
+class="review-grid"
+id="reviewGrid">
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★★
+</div>
+
+<p>
+"The Avery Classic Sneakers are so comfortable!
+I've been wearing them almost every day
+and they still look brand new."
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+M
+</div>
+
+<div>
+<strong>Maria L.</strong>
+<small>Verified Purchase</small>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★★
+</div>
+
+<p>
+"I love the quality of the Marcus Runner.
+Very lightweight and perfect for my morning walks."
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+J
+</div>
+
+<div>
+<strong>Joshua R.</strong>
+<small>Verified Purchase</small>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★☆
+</div>
+
+<p>
+"The Harper Loafers look elegant and feel
+surprisingly comfortable. Definitely worth it."
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+A
+</div>
+
+<div>
+<strong>Angela C.</strong>
+<small>Verified Purchase</small>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★★
+</div>
+
+<p>
+"Beautiful shoes and fast delivery.
+The packaging was also really nice!"
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+K
+</div>
+
+<div>
+<strong>Kevin D.</strong>
+<small>Verified Purchase</small>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="write-review">
+
+<h3>
+Share Your Experience
+</h3>
+
+<p>
+Love your KEN & CRISS shoes?
+Tell us what you think.
+</p>
+
+<form onsubmit="submitReview(event)">
+
+<div class="star-select">
+
+<label>
+Your Rating
+</label>
+
+<select id="reviewRating" required>
+
+<option value="">
+Select rating
+</option>
+
+<option value="5">
+★★★★★ — Excellent
+</option>
+
+<option value="4">
+★★★★☆ — Very Good
+</option>
+
+<option value="3">
+★★★☆☆ — Good
+</option>
+
+<option value="2">
+★★☆☆☆ — Fair
+</option>
+
+<option value="1">
+★☆☆☆☆ — Poor
+</option>
+
+</select>
+
+</div>
+
+<input
+id="reviewName"
+type="text"
+placeholder="Your name"
+required
+>
+
+<textarea
+id="reviewText"
+placeholder="Write your review..."
+required>
+</textarea>
+
+<button
+class="primary-btn"
+type="submit">
+Submit Review
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<h3>
+KEN & CRISS
+</h3>
+
+<p>
+Modern footwear for everyday confidence.
+</p>
+
+</div>
+
+
+<div>
+
+<h3>
+Explore
+</h3>
+
+<a href="#home">
+Home
+</a>
+
+<a href="#about">
+About Us
+</a>
+
+<a href="#shop">
+Shop
+</a>
+
+<a href="#guide">
+Product Guide
+</a>
+
+</div>
+
+
+<div>
+
+<h3>
+Customer Care
+</h3>
+
+<p>
+Shipping Information
+</p>
+
+<p>
+Returns & Exchanges
+</p>
+
+<p>
+Size Guide
+</p>
+
+<p>
+Contact Us
+</p>
+
+</div>
+
+
+<div>
+
+<h3>
+Follow
+</h3>
+
+<p>
+Instagram
+</p>
+
+<p>
+Facebook
+</p>
+
+<p>
+TikTok
+</p>
+
+</div>
+
+</div>
+
+
+<div class="copyright">
+
+© 2026 KEN & CRISS.
+All rights reserved.
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+     LOGIN
+========================= -->
+
+<div
+class="modal"
+id="loginModal">
+
+<div class="login-box">
+
+<button
+class="close"
+onclick="closeLogin()">
+×
+</button>
+
+<h2>
+Welcome Back
+</h2>
+
+<form onsubmit="login(event)">
+
+<div class="form-group">
+
+<label>
+Email Address
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="you@example.com"
+required
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+Password
+</label>
+
+<input
+type="password"
+id="password"
+placeholder="Enter your password"
+required
+>
+
+</div>
+
+
+<button
+class="login-submit"
+type="submit">
+
+Log In
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     CART
+========================= -->
+
+<div
+class="cart-panel"
+id="cartPanel">
+
+<div class="cart-header">
+
+<h2>
+Your Cart
+</h2>
+
+<button
+class="close"
+onclick="toggleCart()">
+×
+</button>
+
+</div>
+
+
+<div
+class="cart-items"
+id="cartItems">
+</div>
+
+
+<div class="cart-footer">
+
+<div class="total-row">
+
+<span>
+Total
+</span>
+
+<span>
+₱<span id="cartTotal">
+0.00
+</span>
+</span>
+
+</div>
+
+
+<button
+class="checkout-btn"
+onclick="checkout()">
+
+Checkout
+
+</button>
+
+</div>
+
+</div>
+
+
+<div
+class="toast"
+id="toast">
+</div>
+
+
+<script>
+
+/* =========================
+   PRODUCTS
+========================= */
+
+const products = [
+
+{
+id:1,
+name:"Avery Classic Sneakers",
+category:"Sneakers",
+price:2499,
+description:"Clean low-top sneakers with a versatile everyday silhouette.",
+image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:2,
+name:"Luna Court Sneakers",
+category:"Lifestyle",
+price:2799,
+description:"Minimal court-style sneakers designed for everyday outfits.",
+image:"https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:3,
+name:"Marcus Runner",
+category:"Running",
+price:3299,
+description:"Lightweight running shoes with responsive cushioning.",
+image:"https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:4,
+name:"Noir Chelsea Boots",
+category:"Boots",
+price:3899,
+description:"Sleek ankle boots with a classic Chelsea-inspired design.",
+image:"https://images.unsplash.com/photo-1638247025967-b4e38f787b76?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:5,
+name:"Elena Block Heels",
+category:"Heels",
+price:2999,
+description:"Elegant block heels designed for comfort and polished outfits.",
+image:"https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:6,
+name:"Coastline Slides",
+category:"Sandals",
+price:1599,
+description:"Minimal slides for relaxed days and warm-weather styling.",
+image:"https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:7,
+name:"Harper Loafers",
+category:"Loafers",
+price:2799,
+description:"Classic loafers with a clean finish for smart casual looks.",
+image:"https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:8,
+name:"Urban Trek High Tops",
+category:"High Tops",
+price:3099,
+description:"Street-inspired high tops with a sturdy everyday build.",
+image:"https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:9,
+name:"Sienna Ballet Flats",
+category:"Flats",
+price:1899,
+description:"Simple ballet flats for effortless everyday elegance.",
+image:"https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=800&q=85"
+},
+
+{
+id:10,
+name:"Atlas Outdoor Trainers",
+category:"Outdoor",
+price:3599,
+description:"Durable trainers made for active days and weekend adventures.",
+image:"https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=800&q=85"
+}
+
+];
+
+
+/* =========================
+   DATA
+========================= */
+
+let cart =
+JSON.parse(
+localStorage.getItem("kenCrissCart") || "[]"
+);
+
+let loggedIn =
+sessionStorage.getItem("kenCrissLoggedIn")
+===
+"true";
+
+let purchaseHistory =
+JSON.parse(
+localStorage.getItem("kenCrissPurchaseHistory")
+|| "[]"
+);
+
+let userReviews =
+JSON.parse(
+localStorage.getItem("kenCrissReviews")
+|| "[]"
+);
+
+
+/* =========================
+   DISPLAY PRODUCTS
+========================= */
+
+function displayProducts(){
+
+const grid =
+document.getElementById("productGrid");
+
+grid.innerHTML="";
+
+products.forEach(product => {
+
+grid.innerHTML += `
+
+<div class="product-card">
+
+<div class="product-image">
+
+<img
+src="${product.image}"
+alt="${product.name}"
+loading="lazy"
+>
+
+</div>
+
+
+<div class="product-info">
+
+<div class="product-category">
+
+${product.category}
+
+</div>
+
+<h3>
+${product.name}
+</h3>
+
+<p>
+${product.description}
+</p>
+
+
+<div class="product-bottom">
+
+<span class="price">
+
+₱${product.price.toLocaleString(
+"en-PH",
+{
+minimumFractionDigits:2
+}
+)}
+
+</span>
+
+
+<button
+class="add-cart"
+onclick="addToCart(${product.id})">
+
+Add to Cart
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+
+/* =========================
+   CART
+========================= */
+
+function saveCart(){
+
+localStorage.setItem(
+"kenCrissCart",
+JSON.stringify(cart)
+);
+
+}
+
+
+function addToCart(id){
+
+const product =
+products.find(
+p => p.id === id
+);
+
+const existing =
+cart.find(
+item => item.id === id
+);
+
+if(existing){
+
+existing.quantity++;
+
+}else{
+
+cart.push({
+...product,
+quantity:1
+});
+
+}
+
+saveCart();
+
+updateCart();
+
+showToast(
+product.name +
+" added to cart!"
+);
+
+}
+
+
+function removeFromCart(id){
+
+cart =
+cart.filter(
+item => item.id !== id
+);
+
+saveCart();
+
+updateCart();
+
+}
+
+
+function updateCart(){
+
+const box =
+document.getElementById("cartItems");
+
+const count =
+document.getElementById("cartCount");
+
+const totalElement =
+document.getElementById("cartTotal");
+
+
+const quantity =
+cart.reduce(
+(sum,item) =>
+sum + item.quantity,
+0
+);
+
+count.textContent =
+quantity;
+
+
+if(cart.length === 0){
+
+box.innerHTML = `
+
+<div class="empty-cart">
+
+<div style="font-size:45px">
+👟
+</div>
+
+<p>
+Your cart is empty.
+</p>
+
+<small>
+Find your next favorite pair.
+</small>
+
+</div>
+
+`;
+
+}else{
+
+box.innerHTML =
+cart.map(item => `
+
+<div class="cart-item">
+
+<img
+src="${item.image}"
+alt="${item.name}"
+>
+
+<div>
+
+<h4>
+${item.name}
+</h4>
+
+<small>
+₱${item.price.toLocaleString(
+"en-PH",
+{
+minimumFractionDigits:2
+}
+)}
+× ${item.quantity}
+</small>
+
+<button
+class="remove-btn"
+onclick="removeFromCart(${item.id})">
+
+Remove
+
+</button>
+
+</div>
+
+<strong>
+
+₱${(
+item.price *
+item.quantity
+).toLocaleString(
+"en-PH",
+{
+minimumFractionDigits:2
+}
+)}
+
+</strong>
+
+</div>
+
+`).join("");
+
+}
+
+
+const total =
+cart.reduce(
+(sum,item) =>
+sum +
+item.price *
+item.quantity,
+0
+);
+
+totalElement.textContent =
+total.toLocaleString(
+"en-PH",
+{
+minimumFractionDigits:2
+}
+);
+
+}
+
+
+function toggleCart(){
+
+document
+.getElementById("cartPanel")
+.classList
+.toggle("open");
+
+}
+
+
+/* =========================
+   LOGIN
+========================= */
+
+function openLogin(){
+
+document
+.getElementById("loginModal")
+.classList
+.add("active");
+
+}
+
+
+function closeLogin(){
+
+document
+.getElementById("loginModal")
+.classList
+.remove("active");
+
+}
+
+
+function login(event){
+
+event.preventDefault();
+
+loggedIn = true;
+
+sessionStorage.setItem(
+"kenCrissLoggedIn",
+"true"
+);
+
+closeLogin();
+
+setLoginButton();
+
+renderPurchaseHistory();
+
+showToast(
+"Welcome to KEN & CRISS!"
+);
+
+}
+
+
+function logout(){
+
+loggedIn = false;
+
+sessionStorage.removeItem(
+"kenCrissLoggedIn"
+);
+
+setLoginButton();
+
+renderPurchaseHistory();
+
+showToast(
+"You have been logged out."
+);
+
+}
+
+
+function setLoginButton(){
+
+const button =
+document.getElementById(
+"loginButton"
+);
+
+if(loggedIn){
+
+button.textContent =
+"Log Out";
+
+button.onclick =
+logout;
+
+}else{
+
+button.textContent =
+"Log In";
+
+button.onclick =
+openLogin;
+
+}
+
+}
+
+
+/* =========================
+   CHECKOUT
+========================= */
+
+function checkout(){
+
+if(!loggedIn){
+
+showToast(
+"Please log in before checking out."
+);
+
+openLogin();
+
+return;
+
+}
+
+
+if(cart.length === 0){
+
+showToast(
+"Your cart is empty."
+);
+
+return;
+
+}
+
+
+const order = {
+
+orderNumber:
+"KC-" +
+Date.now()
+.toString()
+.slice(-6),
+
+date:
+new Date()
+.toLocaleDateString(
+"en-PH",
+{
+year:"numeric",
+month:"long",
+day:"numeric"
+}
+),
+
+products:
+JSON.parse(
+JSON.stringify(cart)
+),
+
+total:
+cart.reduce(
+(sum,item) =>
+sum +
+item.price *
+item.quantity,
+0
+)
+
+};
+
+
+purchaseHistory.push(order);
+
+
+localStorage.setItem(
+"kenCrissPurchaseHistory",
+JSON.stringify(
+purchaseHistory
+)
+);
+
+
+cart = [];
+
+saveCart();
+
+updateCart();
+
+renderPurchaseHistory();
+
+showToast(
+"Purchase successful! Order #" +
+order.orderNumber
+);
+
+}
+
+
+/* =========================
+   PURCHASE HISTORY
+========================= */
+
+function renderPurchaseHistory(){
+
+const container =
+document.getElementById(
+"purchaseHistory"
+);
+
+
+if(!loggedIn){
+
+container.innerHTML = `
+
+<div class="history-login-message">
+
+<div class="history-icon">
+🛍️
+</div>
+
+<h3>
+Log in to view your purchases
+</h3>
+
+<p>
+Your order history will appear here
+after you log in.
+</p>
+
+<button
+class="primary-btn"
+onclick="openLogin()">
+
+Log In
+
+</button>
+
+</div>
+
+`;
+
+return;
+
+}
+
+
+if(purchaseHistory.length === 0){
+
+container.innerHTML = `
+
+<div class="history-login-message">
+
+<div class="history-icon">
+👟
+</div>
+
+<h3>
+No purchases yet
+</h3>
+
+<p>
+Your completed orders will appear here.
+</p>
+
+<a
+href="#shop"
+class="primary-btn">
+
+Start Shopping
+
+</a>
+
+</div>
+
+`;
+
+return;
+
+}
+
+
+container.innerHTML =
+
+purchaseHistory
+.slice()
+.reverse()
+.map(order => `
+
+<div class="order-card">
+
+<div class="order-header">
+
+<div>
+
+<div class="order-number">
+
+Order #${order.orderNumber}
+
+</div>
+
+<div class="order-date">
+
+${order.date}
+
+</div>
+
+</div>
+
+<span class="order-status">
+
+Completed
+
+</span>
+
+</div>
+
+
+${order.products.map(item => `
+
+<div class="order-product">
+
+<img
+src="${item.image}"
+alt="${item.name}"
+>
+
+<div>
+
+<h4>
+${item.name}
+</h4>
+
+<p>
+${item.category}
+· Quantity: ${item.quantity}
+</p>
+
+<p>
+₱${(
+item.price *
+item.quantity
+).toLocaleString(
+"en-PH",
+{
+minimumFractionDigits:2
+}
+)}
+</p>
+
+</div>
+
+</div>
+
+`).join("")}
+
+
+<div class="order-total">
+
+Total:
+
+₱${order.total.toLocaleString(
+"en-PH",
+{
+minimumFractionDigits:2
+}
+)}
+
+</div>
+
+</div>
+
+`).join("");
+
+}
+
+
+/* =========================
+   REVIEWS
+========================= */
+
+function submitReview(event){
+
+event.preventDefault();
+
+
+if(!loggedIn){
+
+showToast(
+"Please log in to submit a review."
+);
+
+openLogin();
+
+return;
+
+}
+
+
+const rating =
+Number(
+document.getElementById(
+"reviewRating"
+).value
+);
+
+
+const name =
+document
+.getElementById(
+"reviewName"
+)
+.value
+.trim();
+
+
+const text =
+document
+.getElementById(
+"reviewText"
+)
+.value
+.trim();
+
+
+if(
+!rating ||
+!name ||
+!text
+){
+
+return;
+
+}
+
+
+const review = {
+
+rating:rating,
+
+name:name,
+
+text:text,
+
+stars:
+"★".repeat(rating) +
+"☆".repeat(5-rating)
+
+};
+
+
+userReviews.push(review);
+
+
+localStorage.setItem(
+"kenCrissReviews",
+JSON.stringify(
+userReviews
+)
+);
+
+
+document.getElementById(
+"reviewRating"
+).value="";
+
+
+document.getElementById(
+"reviewName"
+).value="";
+
+
+document.getElementById(
+"reviewText"
+).value="";
+
+
+renderReviews();
+
+showToast(
+"Thank you for your review!"
+);
+
+}
+
+
+function renderReviews(){
+
+const grid =
+document.getElementById(
+"reviewGrid"
+);
+
+
+grid.innerHTML = `
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★★
+</div>
+
+<p>
+"The Avery Classic Sneakers are so comfortable!
+I've been wearing them almost every day
+and they still look brand new."
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+M
+</div>
+
+<div>
+
+<strong>
+Maria L.
+</strong>
+
+<small>
+Verified Purchase
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★★
+</div>
+
+<p>
+"I love the quality of the Marcus Runner.
+Very lightweight and perfect for my morning walks."
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+J
+</div>
+
+<div>
+
+<strong>
+Joshua R.
+</strong>
+
+<small>
+Verified Purchase
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★☆
+</div>
+
+<p>
+"The Harper Loafers look elegant and feel
+surprisingly comfortable. Definitely worth it."
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+A
+</div>
+
+<div>
+
+<strong>
+Angela C.
+</strong>
+
+<small>
+Verified Purchase
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="review-card">
+
+<div class="review-stars">
+★★★★★
+</div>
+
+<p>
+"Beautiful shoes and fast delivery.
+The packaging was also really nice!"
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+K
+</div>
+
+<div>
+
+<strong>
+Kevin D.
+</strong>
+
+<small>
+Verified Purchase
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+
+userReviews
+.slice()
+.reverse()
+.forEach(review => {
+
+grid.innerHTML += `
+
+<div class="review-card">
+
+<div class="review-stars">
+
+${review.stars}
+
+</div>
+
+<p>
+
+"${escapeHTML(
+review.text
+)}"
+
+</p>
+
+<div class="review-user">
+
+<div class="avatar">
+
+${escapeHTML(
+review.name
+.charAt(0)
+.toUpperCase()
+)}
+
+</div>
+
+<div>
+
+<strong>
+
+${escapeHTML(
+review.name
+)}
+
+</strong>
+
+<small>
+Customer Review
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+
+/* =========================
+   SECURITY
+========================= */
+
+function escapeHTML(text){
+
+return text.replace(
+/[&<>"']/g,
+function(character){
+
+return {
+
+"&":"&amp;",
+"<":"&lt;",
+">":"&gt;",
+'"':"&quot;",
+"'":"&#039;"
+
+}[character];
+
+}
+);
+
+}
+
+
+/* =========================
+   TOAST
+========================= */
+
+function showToast(message){
+
+const toast =
+document.getElementById(
+"toast"
+);
+
+toast.textContent =
+message;
+
+toast.classList.add(
+"show"
+);
+
+setTimeout(
+() => {
+toast.classList.remove(
+"show"
+);
+},
+2500
+);
+
+}
+
+
+/* =========================
+   CLOSE LOGIN
+========================= */
+
+document
+.getElementById("loginModal")
+.addEventListener(
+"click",
+function(event){
+
+if(
+event.target === this
+){
+
+closeLogin();
+
+}
+
+});
+
+
+document.addEventListener(
+"keydown",
+function(event){
+
+if(
+event.key === "Escape"
+){
+
+closeLogin();
+
+}
+
+});
+
+
+/* =========================
+   START WEBSITE
+========================= */
+
+displayProducts();
+
+updateCart();
+
+setLoginButton();
+
+renderPurchaseHistory();
+
+renderReviews();
+
+</script>
+
+</body>
+</html>
